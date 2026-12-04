@@ -58,8 +58,9 @@ const APPS: App[] = [
   {
     name: "Mercury - ToolBox",
     icon: "/apps/mercury-toolbox.png",
-    tag: "Web · Android soon",
+    tag: "Web · Android",
     web: "https://toolbox.aquariussolutions.com.do",
+    play: "https://play.google.com/store/apps/details?id=com.aquariussolutions.mercurytoolbox",
     body: "28 everyday tools in one app: level, compass, ruler, metronome, tuner, sound meter, converter and more.",
   },
 ];
