@@ -7,12 +7,12 @@
     </radialGradient>
     <linearGradient id="wave" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#dcdad5"/>
-      <stop offset="55%" stop-color="#b4b3ae"/>
-      <stop offset="100%" stop-color="#85868a"/>
+      <stop offset="55%" stop-color="#d4a537"/>
+      <stop offset="100%" stop-color="#2b5fd6"/>
     </linearGradient>
     <radialGradient id="aurora1" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#85868a" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#85868a" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#2b5fd6" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#2b5fd6" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="aurora2" cx="50%" cy="50%" r="50%">
       <stop offset="0%" stop-color="#dcdad5" stop-opacity="0.45"/>

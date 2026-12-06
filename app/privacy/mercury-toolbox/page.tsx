@@ -44,9 +44,9 @@ export default function MercuryToolboxPrivacy() {
     <div className="relative flex flex-1 flex-col overflow-hidden bg-[#0b0c0f] text-foreground">
       {/* subtle background glow, consistent with the home page */}
       <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
-        <div className="absolute -top-40 left-1/4 h-[30rem] w-[30rem] rounded-full bg-graphite/20 blur-[130px]" />
+        <div className="absolute -top-40 left-1/4 h-[30rem] w-[30rem] rounded-full bg-royal/30 blur-[130px]" />
         <div className="absolute -right-40 top-1/3 h-[26rem] w-[26rem] rounded-full bg-pearl/15 blur-[120px]" />
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(133,134,138,0.12),transparent_60%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(43,95,214,0.14),transparent_60%)]" />
       </div>
 
       {/* Nav */}
@@ -56,7 +56,7 @@ export default function MercuryToolboxPrivacy() {
             href="/"
             className="flex items-center gap-2 text-lg font-semibold tracking-tight"
           >
-            <AquariusGlyph className="text-2xl text-pearl drop-shadow-[0_0_12px_rgba(220,218,213,0.7)]" />
+            <AquariusGlyph className="text-2xl text-pearl drop-shadow-[0_0_12px_rgba(212,165,55,0.6)]" />
             Aquarius&nbsp;Solutions
           </Link>
           <Link

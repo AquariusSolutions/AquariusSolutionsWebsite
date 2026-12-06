@@ -85,9 +85,9 @@ export default function Home() {
       {/* ---- Cosmic background layers ---- */}
       <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
         {/* aurora blobs */}
-        <div className="absolute -top-40 -left-40 h-[36rem] w-[36rem] rounded-full bg-graphite/30 blur-[120px] animate-aurora" />
+        <div className="absolute -top-40 -left-40 h-[36rem] w-[36rem] rounded-full bg-royal/35 blur-[120px] animate-aurora" />
         <div className="absolute top-1/3 -right-40 h-[32rem] w-[32rem] rounded-full bg-pearl/25 blur-[120px] animate-aurora [animation-delay:-6s]" />
-        <div className="absolute bottom-0 left-1/4 h-[30rem] w-[30rem] rounded-full bg-silver/30 blur-[130px] animate-aurora [animation-delay:-12s]" />
+        <div className="absolute bottom-0 left-1/4 h-[30rem] w-[30rem] rounded-full bg-gold/15 blur-[130px] animate-aurora [animation-delay:-12s]" />
         {/* starfield */}
         {STARS.map((s, i) => (
           <span
@@ -104,7 +104,7 @@ export default function Home() {
           />
         ))}
         {/* grid glow */}
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(133,134,138,0.15),transparent_60%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(43,95,214,0.18),transparent_60%)]" />
       </div>
 
       {/* ---- Nav ---- */}
@@ -114,7 +114,7 @@ export default function Home() {
             href="#top"
             className="flex items-center gap-2 text-lg font-semibold tracking-tight"
           >
-            <AquariusGlyph className="text-2xl text-pearl drop-shadow-[0_0_12px_rgba(220,218,213,0.7)]" />
+            <AquariusGlyph className="text-2xl text-pearl drop-shadow-[0_0_12px_rgba(212,165,55,0.6)]" />
             Aquarius&nbsp;Solutions
           </a>
           <div className="hidden items-center gap-8 text-sm text-white/70 sm:flex">
@@ -148,12 +148,12 @@ export default function Home() {
         <section className="grid items-center gap-12 px-6 py-24 md:grid-cols-[1.1fr_0.9fr] md:py-32">
           <div className="animate-rise">
             <span className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-medium text-white/70">
-              <span className="h-1.5 w-1.5 rounded-full bg-pearl animate-twinkle" />
+              <span className="h-1.5 w-1.5 rounded-full bg-gold animate-twinkle" />
               The Age of Aquarius, engineered
             </span>
             <h1 className="mt-6 text-5xl font-semibold leading-[1.05] tracking-tight sm:text-6xl md:text-7xl">
               Ideas that
-              <span className="block bg-gradient-to-r from-pearl via-silver to-graphite bg-[length:200%_auto] bg-clip-text text-transparent animate-shimmer">
+              <span className="block bg-gradient-to-r from-pearl via-gold to-pearl bg-[length:200%_auto] bg-clip-text text-transparent animate-shimmer">
                 soar into products
               </span>
             </h1>
@@ -180,12 +180,12 @@ export default function Home() {
 
           {/* Aquarius constellation */}
           <div className="relative mx-auto aspect-square w-full max-w-sm animate-float">
-            <div className="absolute inset-0 rounded-full bg-gradient-to-br from-graphite/20 to-pearl/10 blur-2xl" />
+            <div className="absolute inset-0 rounded-full bg-gradient-to-br from-royal/30 to-gold/10 blur-2xl" />
             <svg viewBox="0 0 200 200" className="relative h-full w-full">
               <defs>
                 <linearGradient id="line" x1="0" y1="0" x2="1" y2="1">
                   <stop offset="0" stopColor="#dcdad5" />
-                  <stop offset="1" stopColor="#85868a" />
+                  <stop offset="1" stopColor="#d4a537" />
                 </linearGradient>
                 <filter id="glow">
                   <feGaussianBlur stdDeviation="2.5" result="b" />
@@ -262,10 +262,10 @@ export default function Home() {
             {SERVICES.map((s) => (
               <div
                 key={s.title}
-                className="group relative overflow-hidden rounded-2xl border border-white/10 bg-white/[0.03] p-6 backdrop-blur-sm transition-all hover:-translate-y-1 hover:border-pearl/40 hover:bg-white/[0.06] hover:shadow-[0_0_40px_-10px_rgba(220,218,213,0.5)]"
+                className="group relative overflow-hidden rounded-2xl border border-white/10 bg-white/[0.03] p-6 backdrop-blur-sm transition-all hover:-translate-y-1 hover:border-gold/40 hover:bg-white/[0.06] hover:shadow-[0_0_40px_-10px_rgba(212,165,55,0.45)]"
               >
-                <div className="absolute -right-8 -top-8 h-24 w-24 rounded-full bg-pearl/0 blur-2xl transition-all group-hover:bg-pearl/20" />
-                <div className="text-3xl text-pearl">{s.glyph}</div>
+                <div className="absolute -right-8 -top-8 h-24 w-24 rounded-full bg-pearl/0 blur-2xl transition-all group-hover:bg-gold/15" />
+                <div className="text-3xl text-gold">{s.glyph}</div>
                 <h3 className="mt-4 text-lg font-semibold">{s.title}</h3>
                 <p className="mt-2 text-sm leading-6 text-white/55">{s.body}</p>
               </div>
@@ -285,9 +285,9 @@ export default function Home() {
             {APPS.map((a) => (
               <div
                 key={a.name}
-                className="group relative flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-white/[0.03] p-6 backdrop-blur-sm transition-all hover:-translate-y-1 hover:border-pearl/40 hover:bg-white/[0.06] hover:shadow-[0_0_40px_-10px_rgba(220,218,213,0.5)]"
+                className="group relative flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-white/[0.03] p-6 backdrop-blur-sm transition-all hover:-translate-y-1 hover:border-gold/40 hover:bg-white/[0.06] hover:shadow-[0_0_40px_-10px_rgba(212,165,55,0.45)]"
               >
-                <div className="absolute -right-8 -top-8 h-24 w-24 rounded-full bg-pearl/0 blur-2xl transition-all group-hover:bg-pearl/20" />
+                <div className="absolute -right-8 -top-8 h-24 w-24 rounded-full bg-pearl/0 blur-2xl transition-all group-hover:bg-gold/15" />
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={a.icon}
@@ -297,7 +297,7 @@ export default function Home() {
                   className="h-16 w-16 rounded-2xl border border-white/10"
                 />
                 <h3 className="mt-4 text-lg font-semibold">{a.name}</h3>
-                <span className="mt-1 inline-block text-xs font-medium text-pearl">
+                <span className="mt-1 inline-block text-xs font-medium text-gold">
                   {a.tag}
                 </span>
                 <p className="mt-2 flex-1 text-sm leading-6 text-white/55">
@@ -337,7 +337,7 @@ export default function Home() {
           <div className="grid grid-cols-2 gap-6 rounded-3xl border border-white/10 bg-white/[0.03] p-10 backdrop-blur-sm sm:grid-cols-4">
             {STATS.map((s) => (
               <div key={s.label} className="flex h-full flex-col text-center">
-                <div className="flex flex-1 items-center justify-center break-words text-balance bg-gradient-to-r from-pearl to-graphite bg-clip-text text-2xl font-bold leading-tight text-transparent sm:text-4xl">
+                <div className="flex flex-1 items-center justify-center break-words text-balance bg-gradient-to-r from-gold to-pearl bg-clip-text text-2xl font-bold leading-tight text-transparent sm:text-4xl">
                   {s.value}
                 </div>
                 <div className="mt-1 text-sm text-white/50">{s.label}</div>
@@ -377,7 +377,7 @@ export default function Home() {
           >
             <path
               d="M0,60 C150,120 350,0 600,60 C850,120 1050,0 1200,60 L1200,120 L0,120 Z"
-              fill="rgba(220,218,213,0.12)"
+              fill="rgba(43,95,214,0.22)"
             />
           </svg>
           <svg
@@ -387,7 +387,7 @@ export default function Home() {
           >
             <path
               d="M0,60 C150,120 350,0 600,60 C850,120 1050,0 1200,60 L1200,120 L0,120 Z"
-              fill="rgba(220,218,213,0.12)"
+              fill="rgba(43,95,214,0.22)"
             />
           </svg>
         </div>

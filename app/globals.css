@@ -4,7 +4,8 @@
   --background: #0b0c0f;
   --foreground: #ecebe7;
   --pearl: #dcdad5;
-  --graphite: #85868a;
+  --gold: #d4a537;
+  --royal: #2b5fd6;
   --silver: #b4b3ae;
 }
 
@@ -12,7 +13,8 @@
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-pearl: var(--pearl);
-  --color-graphite: var(--graphite);
+  --color-gold: var(--gold);
+  --color-royal: var(--royal);
   --color-silver: var(--silver);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
