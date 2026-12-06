@@ -25,9 +25,9 @@ const cosmobio = localFont({
 const siteUrl =
   process.env.NEXT_PUBLIC_SITE_URL ?? "https://aquariussolutions.com.do";
 
-const title = "Aquarius Solutions — Ideas That Flow";
+const title = "Aquarius Solutions — Ideas That Soar";
 const description =
-  "Aquarius Solutions builds bold digital products. Software, design, and cloud — engineered to flow.";
+  "Aquarius Solutions builds bold digital products. Software, design, and cloud — engineered to soar.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

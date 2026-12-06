@@ -45,11 +45,11 @@ function Section({
 
 export default function DeleteAccount() {
   return (
-    <div className="relative flex flex-1 flex-col overflow-hidden bg-[#05060f] text-foreground">
+    <div className="relative flex flex-1 flex-col overflow-hidden bg-[#0b0c0f] text-foreground">
       <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
-        <div className="absolute -top-40 left-1/4 h-[30rem] w-[30rem] rounded-full bg-violet/20 blur-[130px]" />
-        <div className="absolute -right-40 top-1/3 h-[26rem] w-[26rem] rounded-full bg-aqua/15 blur-[120px]" />
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(124,58,237,0.12),transparent_60%)]" />
+        <div className="absolute -top-40 left-1/4 h-[30rem] w-[30rem] rounded-full bg-graphite/20 blur-[130px]" />
+        <div className="absolute -right-40 top-1/3 h-[26rem] w-[26rem] rounded-full bg-pearl/15 blur-[120px]" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(133,134,138,0.12),transparent_60%)]" />
       </div>
 
       <header className="sticky top-0 z-50 backdrop-blur-md">
@@ -58,7 +58,7 @@ export default function DeleteAccount() {
             href="/"
             className="flex items-center gap-2 text-lg font-semibold tracking-tight"
           >
-            <AquariusGlyph className="text-2xl text-aqua drop-shadow-[0_0_12px_rgba(34,211,238,0.7)]" />
+            <AquariusGlyph className="text-2xl text-pearl drop-shadow-[0_0_12px_rgba(220,218,213,0.7)]" />
             Aquarius&nbsp;Solutions
           </Link>
           <Link
@@ -92,7 +92,7 @@ export default function DeleteAccount() {
           </p>
           <a
             href={mailtoHref}
-            className="mt-2 inline-flex h-12 items-center justify-center rounded-full bg-gradient-to-r from-aqua to-indigo px-7 font-medium text-[#05060f] transition-transform hover:scale-[1.03] hover:shadow-[0_0_30px_rgba(34,211,238,0.5)]"
+            className="mt-2 inline-flex h-12 items-center justify-center rounded-full bg-gradient-to-r from-pearl to-silver px-7 font-medium text-[#0b0c0f] transition-transform hover:scale-[1.03] hover:shadow-[0_0_30px_rgba(220,218,213,0.5)]"
           >
             Request account deletion
           </a>
@@ -100,7 +100,7 @@ export default function DeleteAccount() {
             Or email us directly at{" "}
             <a
               href={`mailto:${CONTACT_EMAIL}`}
-              className="text-aqua underline-offset-4 hover:underline"
+              className="text-pearl underline-offset-4 hover:underline"
             >
               {CONTACT_EMAIL}
             </a>{" "}
@@ -142,7 +142,7 @@ export default function DeleteAccount() {
             For full details on how we handle your information, see our{" "}
             <Link
               href="/privacy"
-              className="text-aqua underline-offset-4 hover:underline"
+              className="text-pearl underline-offset-4 hover:underline"
             >
               Privacy Policy
             </Link>
@@ -154,13 +154,13 @@ export default function DeleteAccount() {
       <footer className="border-t border-white/10 px-6 py-8">
         <div className="mx-auto flex w-full max-w-3xl flex-col items-center justify-between gap-3 text-sm text-white/40 sm:flex-row">
           <span className="flex items-center gap-2">
-            <AquariusGlyph className="text-aqua" /> Aquarius Solutions, S.R.L.
+            <AquariusGlyph className="text-pearl" /> Aquarius Solutions, S.R.L.
           </span>
           <div className="flex items-center gap-4">
             <Link href="/privacy" className="transition-colors hover:text-white">
               Privacy
             </Link>
-            <span>© {new Date().getFullYear()} — Ideas that flow.</span>
+            <span>© {new Date().getFullYear()} — Ideas that soar.</span>
           </div>
         </div>
       </footer>

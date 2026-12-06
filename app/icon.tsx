@@ -21,13 +21,13 @@ export default async function Icon() {
       style={{
         fontFamily: "Cosmobio",
         fontSize: 26,
-        background: "#05060f",
+        background: "#0b0c0f",
         width: "100%",
         height: "100%",
         display: "flex",
         alignItems: "center",
         justifyContent: "center",
-        color: "#22d3ee",
+        color: "#dcdad5",
         borderRadius: "50%",
       }}
     >

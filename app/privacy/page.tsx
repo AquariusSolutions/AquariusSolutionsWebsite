@@ -40,12 +40,12 @@ function Section({
 
 export default function PrivacyPolicy() {
   return (
-    <div className="relative flex flex-1 flex-col overflow-hidden bg-[#05060f] text-foreground">
+    <div className="relative flex flex-1 flex-col overflow-hidden bg-[#0b0c0f] text-foreground">
       {/* subtle background glow, consistent with the home page */}
       <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
-        <div className="absolute -top-40 left-1/4 h-[30rem] w-[30rem] rounded-full bg-violet/20 blur-[130px]" />
-        <div className="absolute -right-40 top-1/3 h-[26rem] w-[26rem] rounded-full bg-aqua/15 blur-[120px]" />
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(124,58,237,0.12),transparent_60%)]" />
+        <div className="absolute -top-40 left-1/4 h-[30rem] w-[30rem] rounded-full bg-graphite/20 blur-[130px]" />
+        <div className="absolute -right-40 top-1/3 h-[26rem] w-[26rem] rounded-full bg-pearl/15 blur-[120px]" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(133,134,138,0.12),transparent_60%)]" />
       </div>
 
       {/* Nav */}
@@ -55,7 +55,7 @@ export default function PrivacyPolicy() {
             href="/"
             className="flex items-center gap-2 text-lg font-semibold tracking-tight"
           >
-            <AquariusGlyph className="text-2xl text-aqua drop-shadow-[0_0_12px_rgba(34,211,238,0.7)]" />
+            <AquariusGlyph className="text-2xl text-pearl drop-shadow-[0_0_12px_rgba(220,218,213,0.7)]" />
             Aquarius&nbsp;Solutions
           </Link>
           <Link
@@ -95,7 +95,7 @@ export default function PrivacyPolicy() {
             Services. You can reach us at any time at{" "}
             <a
               href={`mailto:${CONTACT_EMAIL}`}
-              className="text-aqua underline-offset-4 hover:underline"
+              className="text-pearl underline-offset-4 hover:underline"
             >
               {CONTACT_EMAIL}
             </a>
@@ -195,7 +195,7 @@ export default function PrivacyPolicy() {
               href="https://policies.google.com/privacy"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-aqua underline-offset-4 hover:underline"
+              className="text-pearl underline-offset-4 hover:underline"
             >
               Google&rsquo;s Privacy Policy
             </a>
@@ -232,7 +232,7 @@ export default function PrivacyPolicy() {
             data, contact us at{" "}
             <a
               href={`mailto:${CONTACT_EMAIL}`}
-              className="text-aqua underline-offset-4 hover:underline"
+              className="text-pearl underline-offset-4 hover:underline"
             >
               {CONTACT_EMAIL}
             </a>
@@ -285,7 +285,7 @@ export default function PrivacyPolicy() {
             your data, contact us at{" "}
             <a
               href={`mailto:${CONTACT_EMAIL}`}
-              className="text-aqua underline-offset-4 hover:underline"
+              className="text-pearl underline-offset-4 hover:underline"
             >
               {CONTACT_EMAIL}
             </a>
@@ -298,9 +298,9 @@ export default function PrivacyPolicy() {
       <footer className="border-t border-white/10 px-6 py-8">
         <div className="mx-auto flex w-full max-w-3xl flex-col items-center justify-between gap-3 text-sm text-white/40 sm:flex-row">
           <span className="flex items-center gap-2">
-            <AquariusGlyph className="text-aqua" /> Aquarius Solutions, S.R.L.
+            <AquariusGlyph className="text-pearl" /> Aquarius Solutions, S.R.L.
           </span>
-          <span>© {new Date().getFullYear()} — Ideas that flow.</span>
+          <span>© {new Date().getFullYear()} — Ideas that soar.</span>
         </div>
       </footer>
     </div>

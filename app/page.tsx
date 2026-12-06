@@ -21,7 +21,7 @@ const SERVICES = [
   {
     glyph: "☁",
     title: "Cloud Solutions",
-    body: "Scalable cloud infrastructure and deployments that just flow.",
+    body: "Scalable cloud infrastructure and deployments, light as air.",
   },
   {
     glyph: "◈",
@@ -63,6 +63,13 @@ const APPS: App[] = [
     play: "https://play.google.com/store/apps/details?id=com.aquariussolutions.mercurytoolbox",
     body: "28 everyday tools in one app: level, compass, ruler, metronome, tuner, sound meter, converter and more.",
   },
+  {
+    name: "Venus Love",
+    icon: "/apps/venus-love.png",
+    tag: "Web app · iPhone & Android",
+    web: "https://venuslove.aquariussolutions.com.do",
+    body: "Plan dates you'll both love, stay in sync with her cycle day by day, chat with your partner, and meet singles who fit you.",
+  },
 ];
 
 const STATS = [
@@ -74,13 +81,13 @@ const STATS = [
 
 export default function Home() {
   return (
-    <div className="relative flex flex-1 flex-col overflow-hidden bg-[#05060f] text-foreground">
+    <div className="relative flex flex-1 flex-col overflow-hidden bg-[#0b0c0f] text-foreground">
       {/* ---- Cosmic background layers ---- */}
       <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
         {/* aurora blobs */}
-        <div className="absolute -top-40 -left-40 h-[36rem] w-[36rem] rounded-full bg-violet/30 blur-[120px] animate-aurora" />
-        <div className="absolute top-1/3 -right-40 h-[32rem] w-[32rem] rounded-full bg-aqua/25 blur-[120px] animate-aurora [animation-delay:-6s]" />
-        <div className="absolute bottom-0 left-1/4 h-[30rem] w-[30rem] rounded-full bg-indigo/30 blur-[130px] animate-aurora [animation-delay:-12s]" />
+        <div className="absolute -top-40 -left-40 h-[36rem] w-[36rem] rounded-full bg-graphite/30 blur-[120px] animate-aurora" />
+        <div className="absolute top-1/3 -right-40 h-[32rem] w-[32rem] rounded-full bg-pearl/25 blur-[120px] animate-aurora [animation-delay:-6s]" />
+        <div className="absolute bottom-0 left-1/4 h-[30rem] w-[30rem] rounded-full bg-silver/30 blur-[130px] animate-aurora [animation-delay:-12s]" />
         {/* starfield */}
         {STARS.map((s, i) => (
           <span
@@ -97,7 +104,7 @@ export default function Home() {
           />
         ))}
         {/* grid glow */}
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(124,58,237,0.15),transparent_60%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(133,134,138,0.15),transparent_60%)]" />
       </div>
 
       {/* ---- Nav ---- */}
@@ -107,7 +114,7 @@ export default function Home() {
             href="#top"
             className="flex items-center gap-2 text-lg font-semibold tracking-tight"
           >
-            <AquariusGlyph className="text-2xl text-aqua drop-shadow-[0_0_12px_rgba(34,211,238,0.7)]" />
+            <AquariusGlyph className="text-2xl text-pearl drop-shadow-[0_0_12px_rgba(220,218,213,0.7)]" />
             Aquarius&nbsp;Solutions
           </a>
           <div className="hidden items-center gap-8 text-sm text-white/70 sm:flex">
@@ -126,7 +133,7 @@ export default function Home() {
           </div>
           <a
             href="#contact"
-            className="rounded-full border border-white/15 bg-white/5 px-4 py-2 text-sm font-medium transition-all hover:border-aqua/60 hover:bg-aqua/10 hover:shadow-[0_0_20px_rgba(34,211,238,0.35)]"
+            className="rounded-full border border-white/15 bg-white/5 px-4 py-2 text-sm font-medium transition-all hover:border-pearl/60 hover:bg-pearl/10 hover:shadow-[0_0_20px_rgba(220,218,213,0.35)]"
           >
             Start a project
           </a>
@@ -141,13 +148,13 @@ export default function Home() {
         <section className="grid items-center gap-12 px-6 py-24 md:grid-cols-[1.1fr_0.9fr] md:py-32">
           <div className="animate-rise">
             <span className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-medium text-white/70">
-              <span className="h-1.5 w-1.5 rounded-full bg-aqua animate-twinkle" />
+              <span className="h-1.5 w-1.5 rounded-full bg-pearl animate-twinkle" />
               The Age of Aquarius, engineered
             </span>
             <h1 className="mt-6 text-5xl font-semibold leading-[1.05] tracking-tight sm:text-6xl md:text-7xl">
               Ideas that
-              <span className="block bg-gradient-to-r from-aqua via-indigo to-violet bg-[length:200%_auto] bg-clip-text text-transparent animate-shimmer">
-                flow into products
+              <span className="block bg-gradient-to-r from-pearl via-silver to-graphite bg-[length:200%_auto] bg-clip-text text-transparent animate-shimmer">
+                soar into products
               </span>
             </h1>
             <p className="mt-6 max-w-md text-lg leading-8 text-white/60">
@@ -158,7 +165,7 @@ export default function Home() {
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
               <a
                 href="#contact"
-                className="flex h-12 items-center justify-center rounded-full bg-gradient-to-r from-aqua to-indigo px-7 font-medium text-[#05060f] transition-transform hover:scale-[1.03] hover:shadow-[0_0_30px_rgba(34,211,238,0.5)]"
+                className="flex h-12 items-center justify-center rounded-full bg-gradient-to-r from-pearl to-silver px-7 font-medium text-[#0b0c0f] transition-transform hover:scale-[1.03] hover:shadow-[0_0_30px_rgba(220,218,213,0.5)]"
               >
                 Launch with us
               </a>
@@ -173,12 +180,12 @@ export default function Home() {
 
           {/* Aquarius constellation */}
           <div className="relative mx-auto aspect-square w-full max-w-sm animate-float">
-            <div className="absolute inset-0 rounded-full bg-gradient-to-br from-violet/20 to-aqua/10 blur-2xl" />
+            <div className="absolute inset-0 rounded-full bg-gradient-to-br from-graphite/20 to-pearl/10 blur-2xl" />
             <svg viewBox="0 0 200 200" className="relative h-full w-full">
               <defs>
                 <linearGradient id="line" x1="0" y1="0" x2="1" y2="1">
-                  <stop offset="0" stopColor="#22d3ee" />
-                  <stop offset="1" stopColor="#7c3aed" />
+                  <stop offset="0" stopColor="#dcdad5" />
+                  <stop offset="1" stopColor="#85868a" />
                 </linearGradient>
                 <filter id="glow">
                   <feGaussianBlur stdDeviation="2.5" result="b" />
@@ -221,7 +228,7 @@ export default function Home() {
                   cx={cx}
                   cy={cy}
                   r="3"
-                  fill="#e8ecff"
+                  fill="#ecebe7"
                   filter="url(#glow)"
                   className="animate-twinkle"
                   style={{ animationDelay: `${i * 0.3}s` }}
@@ -255,10 +262,10 @@ export default function Home() {
             {SERVICES.map((s) => (
               <div
                 key={s.title}
-                className="group relative overflow-hidden rounded-2xl border border-white/10 bg-white/[0.03] p-6 backdrop-blur-sm transition-all hover:-translate-y-1 hover:border-aqua/40 hover:bg-white/[0.06] hover:shadow-[0_0_40px_-10px_rgba(34,211,238,0.5)]"
+                className="group relative overflow-hidden rounded-2xl border border-white/10 bg-white/[0.03] p-6 backdrop-blur-sm transition-all hover:-translate-y-1 hover:border-pearl/40 hover:bg-white/[0.06] hover:shadow-[0_0_40px_-10px_rgba(220,218,213,0.5)]"
               >
-                <div className="absolute -right-8 -top-8 h-24 w-24 rounded-full bg-aqua/0 blur-2xl transition-all group-hover:bg-aqua/20" />
-                <div className="text-3xl text-aqua">{s.glyph}</div>
+                <div className="absolute -right-8 -top-8 h-24 w-24 rounded-full bg-pearl/0 blur-2xl transition-all group-hover:bg-pearl/20" />
+                <div className="text-3xl text-pearl">{s.glyph}</div>
                 <h3 className="mt-4 text-lg font-semibold">{s.title}</h3>
                 <p className="mt-2 text-sm leading-6 text-white/55">{s.body}</p>
               </div>
@@ -278,9 +285,9 @@ export default function Home() {
             {APPS.map((a) => (
               <div
                 key={a.name}
-                className="group relative flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-white/[0.03] p-6 backdrop-blur-sm transition-all hover:-translate-y-1 hover:border-aqua/40 hover:bg-white/[0.06] hover:shadow-[0_0_40px_-10px_rgba(34,211,238,0.5)]"
+                className="group relative flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-white/[0.03] p-6 backdrop-blur-sm transition-all hover:-translate-y-1 hover:border-pearl/40 hover:bg-white/[0.06] hover:shadow-[0_0_40px_-10px_rgba(220,218,213,0.5)]"
               >
-                <div className="absolute -right-8 -top-8 h-24 w-24 rounded-full bg-aqua/0 blur-2xl transition-all group-hover:bg-aqua/20" />
+                <div className="absolute -right-8 -top-8 h-24 w-24 rounded-full bg-pearl/0 blur-2xl transition-all group-hover:bg-pearl/20" />
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={a.icon}
@@ -290,7 +297,7 @@ export default function Home() {
                   className="h-16 w-16 rounded-2xl border border-white/10"
                 />
                 <h3 className="mt-4 text-lg font-semibold">{a.name}</h3>
-                <span className="mt-1 inline-block text-xs font-medium text-aqua">
+                <span className="mt-1 inline-block text-xs font-medium text-pearl">
                   {a.tag}
                 </span>
                 <p className="mt-2 flex-1 text-sm leading-6 text-white/55">
@@ -303,7 +310,7 @@ export default function Home() {
                       target="_blank"
                       rel="noopener noreferrer"
                       aria-label={`Open ${a.name} on the web`}
-                      className="inline-flex items-center gap-1 text-aqua transition-colors hover:text-white"
+                      className="inline-flex items-center gap-1 text-pearl transition-colors hover:text-white"
                     >
                       Open on the web <span aria-hidden>→</span>
                     </a>
@@ -314,7 +321,7 @@ export default function Home() {
                       target="_blank"
                       rel="noopener noreferrer"
                       aria-label={`${a.name} on Google Play`}
-                      className="inline-flex items-center gap-1 text-aqua transition-colors hover:text-white"
+                      className="inline-flex items-center gap-1 text-pearl transition-colors hover:text-white"
                     >
                       Get it on Google Play <span aria-hidden>→</span>
                     </a>
@@ -330,7 +337,7 @@ export default function Home() {
           <div className="grid grid-cols-2 gap-6 rounded-3xl border border-white/10 bg-white/[0.03] p-10 backdrop-blur-sm sm:grid-cols-4">
             {STATS.map((s) => (
               <div key={s.label} className="flex h-full flex-col text-center">
-                <div className="flex flex-1 items-center justify-center break-words text-balance bg-gradient-to-r from-aqua to-violet bg-clip-text text-2xl font-bold leading-tight text-transparent sm:text-4xl">
+                <div className="flex flex-1 items-center justify-center break-words text-balance bg-gradient-to-r from-pearl to-graphite bg-clip-text text-2xl font-bold leading-tight text-transparent sm:text-4xl">
                   {s.value}
                 </div>
                 <div className="mt-1 text-sm text-white/50">{s.label}</div>
@@ -342,14 +349,14 @@ export default function Home() {
         {/* ---- Contact CTA ---- */}
         <section id="contact" className="px-6 py-24 text-center">
           <h2 className="mx-auto max-w-2xl text-4xl font-semibold leading-tight tracking-tight sm:text-5xl">
-            Ready to make waves?
+            Ready to take flight?
           </h2>
           <p className="mx-auto mt-4 max-w-md text-white/55">
             Tell us where you want to go. We&apos;ll chart the course.
           </p>
           <a
             href="mailto:info@aquariussolutions.com.do"
-            className="mt-8 inline-flex h-13 items-center justify-center rounded-full bg-gradient-to-r from-aqua to-indigo px-8 py-3.5 font-medium text-[#05060f] transition-transform hover:scale-[1.03] hover:shadow-[0_0_30px_rgba(34,211,238,0.5)]"
+            className="mt-8 inline-flex h-13 items-center justify-center rounded-full bg-gradient-to-r from-pearl to-silver px-8 py-3.5 font-medium text-[#0b0c0f] transition-transform hover:scale-[1.03] hover:shadow-[0_0_30px_rgba(220,218,213,0.5)]"
           >
             info@aquariussolutions.com.do
           </a>
@@ -360,9 +367,9 @@ export default function Home() {
         </section>
       </main>
 
-      {/* ---- Wave divider + footer ---- */}
+      {/* ---- Air-current divider + footer ---- */}
       <div aria-hidden className="relative h-24 w-full overflow-hidden">
-        <div className="absolute bottom-0 left-0 flex w-[200%] animate-wave">
+        <div className="absolute bottom-0 left-0 flex w-[200%] animate-drift">
           <svg
             viewBox="0 0 1200 120"
             preserveAspectRatio="none"
@@ -370,7 +377,7 @@ export default function Home() {
           >
             <path
               d="M0,60 C150,120 350,0 600,60 C850,120 1050,0 1200,60 L1200,120 L0,120 Z"
-              fill="rgba(34,211,238,0.12)"
+              fill="rgba(220,218,213,0.12)"
             />
           </svg>
           <svg
@@ -380,7 +387,7 @@ export default function Home() {
           >
             <path
               d="M0,60 C150,120 350,0 600,60 C850,120 1050,0 1200,60 L1200,120 L0,120 Z"
-              fill="rgba(34,211,238,0.12)"
+              fill="rgba(220,218,213,0.12)"
             />
           </svg>
         </div>
@@ -388,7 +395,7 @@ export default function Home() {
       <footer className="border-t border-white/10 px-6 py-8">
         <div className="mx-auto flex w-full max-w-6xl flex-col items-center justify-between gap-3 text-sm text-white/40 sm:flex-row">
           <span className="flex items-center gap-2">
-            <AquariusGlyph className="text-aqua" /> Aquarius Solutions, S.R.L.
+            <AquariusGlyph className="text-pearl" /> Aquarius Solutions, S.R.L.
           </span>
           <div className="flex items-center gap-4">
             <a href="/privacy" className="transition-colors hover:text-white">
@@ -400,7 +407,7 @@ export default function Home() {
             >
               Delete account
             </a>
-            <span>© {new Date().getFullYear()} — Ideas that flow.</span>
+            <span>© {new Date().getFullYear()} — Ideas that soar.</span>
           </div>
         </div>
       </footer>

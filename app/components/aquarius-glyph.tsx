@@ -1,4 +1,4 @@
-// The Aquarius water-bearer sign, rendered from Cosmobiofont2 where it is
+// The Aquarius sign (an air sign, the water-bearer), rendered from Cosmobiofont2 where it is
 // mapped to the letter "A". Kept as a component so the mapping lives in one
 // place — if the font ever changes, only this file needs to update.
 
