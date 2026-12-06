@@ -133,7 +133,7 @@ export default function Home() {
           </div>
           <a
             href="#contact"
-            className="rounded-full border border-white/15 bg-white/5 px-4 py-2 text-sm font-medium transition-all hover:border-pearl/60 hover:bg-pearl/10 hover:shadow-[0_0_20px_rgba(220,218,213,0.35)]"
+            className="rounded-full border border-white/15 bg-white/5 px-4 py-2 text-sm font-medium transition-all hover:border-pearl/60 hover:bg-pearl/10 hover:shadow-[0_0_20px_rgba(207,225,227,0.35)]"
           >
             Start a project
           </a>
@@ -165,7 +165,7 @@ export default function Home() {
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
               <a
                 href="#contact"
-                className="flex h-12 items-center justify-center rounded-full bg-gradient-to-r from-pearl to-silver px-7 font-medium text-[#0b0c0f] transition-transform hover:scale-[1.03] hover:shadow-[0_0_30px_rgba(220,218,213,0.5)]"
+                className="flex h-12 items-center justify-center rounded-full bg-gradient-to-r from-pearl to-silver px-7 font-medium text-[#0b0c0f] transition-transform hover:scale-[1.03] hover:shadow-[0_0_30px_rgba(207,225,227,0.5)]"
               >
                 Launch with us
               </a>
@@ -184,7 +184,7 @@ export default function Home() {
             <svg viewBox="0 0 200 200" className="relative h-full w-full">
               <defs>
                 <linearGradient id="line" x1="0" y1="0" x2="1" y2="1">
-                  <stop offset="0" stopColor="#dcdad5" />
+                  <stop offset="0" stopColor="#cfe1e3" />
                   <stop offset="1" stopColor="#d4a537" />
                 </linearGradient>
                 <filter id="glow">
@@ -228,7 +228,7 @@ export default function Home() {
                   cx={cx}
                   cy={cy}
                   r="3"
-                  fill="#ecebe7"
+                  fill="#e8eff0"
                   filter="url(#glow)"
                   className="animate-twinkle"
                   style={{ animationDelay: `${i * 0.3}s` }}
@@ -356,7 +356,7 @@ export default function Home() {
           </p>
           <a
             href="mailto:info@aquariussolutions.com.do"
-            className="mt-8 inline-flex h-13 items-center justify-center rounded-full bg-gradient-to-r from-pearl to-silver px-8 py-3.5 font-medium text-[#0b0c0f] transition-transform hover:scale-[1.03] hover:shadow-[0_0_30px_rgba(220,218,213,0.5)]"
+            className="mt-8 inline-flex h-13 items-center justify-center rounded-full bg-gradient-to-r from-pearl to-silver px-8 py-3.5 font-medium text-[#0b0c0f] transition-transform hover:scale-[1.03] hover:shadow-[0_0_30px_rgba(207,225,227,0.5)]"
           >
             info@aquariussolutions.com.do
           </a>

@@ -27,7 +27,7 @@ export default async function Icon() {
         display: "flex",
         alignItems: "center",
         justifyContent: "center",
-        color: "#dcdad5",
+        color: "#cfe1e3",
         borderRadius: "50%",
       }}
     >

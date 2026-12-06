@@ -2,11 +2,11 @@
 
 :root {
   --background: #0b0c0f;
-  --foreground: #ecebe7;
-  --pearl: #dcdad5;
+  --foreground: #e8eff0;
+  --pearl: #cfe1e3;
   --gold: #d4a537;
   --royal: #2b5fd6;
-  --silver: #b4b3ae;
+  --silver: #a7bec1;
 }
 
 @theme inline {

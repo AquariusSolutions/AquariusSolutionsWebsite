@@ -92,7 +92,7 @@ export default function DeleteAccount() {
           </p>
           <a
             href={mailtoHref}
-            className="mt-2 inline-flex h-12 items-center justify-center rounded-full bg-gradient-to-r from-pearl to-silver px-7 font-medium text-[#0b0c0f] transition-transform hover:scale-[1.03] hover:shadow-[0_0_30px_rgba(220,218,213,0.5)]"
+            className="mt-2 inline-flex h-12 items-center justify-center rounded-full bg-gradient-to-r from-pearl to-silver px-7 font-medium text-[#0b0c0f] transition-transform hover:scale-[1.03] hover:shadow-[0_0_30px_rgba(207,225,227,0.5)]"
           >
             Request account deletion
           </a>
