@@ -208,7 +208,14 @@ export default function VenusLovePrivacy() {
             information, plans, places, dreams, Discover card, likes, matches and chats from
             our servers. Reports you sent about other people may be kept for
             safety review. To ask for deletion another way, email us at the
-            address below.
+            address below. Step-by-step instructions:{" "}
+            <Link
+              href="/privacy/venus-love/delete-account"
+              className="text-pearl underline-offset-4 hover:underline"
+            >
+              delete your Venus Love account
+            </Link>
+            .
           </p>
         </Section>
 
