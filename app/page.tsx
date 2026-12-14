@@ -109,15 +109,18 @@ export default function Home() {
 
       {/* ---- Nav ---- */}
       <header className="sticky top-0 z-50 backdrop-blur-md">
-        <nav className="mx-auto flex w-full max-w-6xl items-center justify-between px-6 py-5">
+        <nav className="mx-auto flex w-full max-w-6xl items-center justify-between gap-3 px-4 py-5 sm:gap-4 sm:px-6">
           <a
             href="#top"
-            className="flex items-center gap-2 text-lg font-semibold tracking-tight"
+            className="flex shrink-0 items-center gap-2 text-base font-semibold tracking-tight sm:text-lg"
           >
-            <BrandMark priority className="drop-shadow-[0_0_10px_rgba(207,225,227,0.35)]" />
+            <BrandMark
+              priority
+              className="h-8 w-8 drop-shadow-[0_0_10px_rgba(207,225,227,0.35)] sm:h-10 sm:w-10"
+            />
             Aquarius&nbsp;Solutions
           </a>
-          <div className="hidden items-center gap-8 text-sm text-white/70 sm:flex">
+          <div className="hidden items-center gap-6 text-sm text-white/70 md:flex lg:gap-8">
             <a href="#services" className="transition-colors hover:text-white">
               Services
             </a>
@@ -133,7 +136,7 @@ export default function Home() {
           </div>
           <a
             href="#contact"
-            className="rounded-full border border-white/15 bg-white/5 px-4 py-2 text-sm font-medium transition-all hover:border-pearl/60 hover:bg-pearl/10 hover:shadow-[0_0_20px_rgba(207,225,227,0.35)]"
+            className="shrink-0 whitespace-nowrap rounded-full border border-white/15 bg-white/5 px-4 py-2 text-sm font-medium transition-all hover:border-pearl/60 hover:bg-pearl/10 hover:shadow-[0_0_20px_rgba(207,225,227,0.35)]"
           >
             Start a project
           </a>
