@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { AquariusGlyph } from "../../components/aquarius-glyph";
+import { BrandMark } from "../../components/brand-mark";
 
 const EFFECTIVE_DATE = "December 4, 2026";
 const CONTACT_EMAIL = "info@aquariussolutions.com.do";
@@ -56,7 +57,7 @@ export default function VenusLovePrivacy() {
             href="/"
             className="flex items-center gap-2 text-lg font-semibold tracking-tight"
           >
-            <AquariusGlyph className="text-2xl text-pearl drop-shadow-[0_0_12px_rgba(212,165,55,0.6)]" />
+            <BrandMark priority className="drop-shadow-[0_0_10px_rgba(207,225,227,0.35)]" />
             Aquarius&nbsp;Solutions
           </Link>
           <Link

@@ -1,4 +1,5 @@
 import { AquariusGlyph } from "./components/aquarius-glyph";
+import { BrandMark } from "./components/brand-mark";
 
 const STARS = Array.from({ length: 60 }, (_, i) => {
   // deterministic pseudo-random so server and client render match
@@ -114,7 +115,7 @@ export default function Home() {
             href="#top"
             className="flex items-center gap-2 text-lg font-semibold tracking-tight"
           >
-            <AquariusGlyph className="text-2xl text-pearl drop-shadow-[0_0_12px_rgba(212,165,55,0.6)]" />
+            <BrandMark priority className="drop-shadow-[0_0_10px_rgba(207,225,227,0.35)]" />
             Aquarius&nbsp;Solutions
           </a>
           <div className="hidden items-center gap-8 text-sm text-white/70 sm:flex">
