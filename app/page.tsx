@@ -1,4 +1,3 @@
-import { AquariusGlyph } from "./components/aquarius-glyph";
 import { BrandMark } from "./components/brand-mark";
 
 const STARS = Array.from({ length: 60 }, (_, i) => {
@@ -396,7 +395,7 @@ export default function Home() {
       <footer className="border-t border-white/10 px-6 py-8">
         <div className="mx-auto flex w-full max-w-6xl flex-col items-center justify-between gap-3 text-sm text-white/40 sm:flex-row">
           <span className="flex items-center gap-2">
-            <AquariusGlyph className="text-pearl" /> Aquarius Solutions, S.R.L.
+            <BrandMark size={20} /> Aquarius Solutions, S.R.L.
           </span>
           <div className="flex items-center gap-4">
             <a href="/privacy" className="transition-colors hover:text-white">

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { AquariusGlyph } from "../components/aquarius-glyph";
+import { BrandMark } from "../components/brand-mark";
 
 const CONTACT_EMAIL = "info@aquariussolutions.com.do";
 const APP_NAME = "Chesster";
@@ -58,7 +58,7 @@ export default function DeleteAccount() {
             href="/"
             className="flex items-center gap-2 text-lg font-semibold tracking-tight"
           >
-            <AquariusGlyph className="text-2xl text-pearl drop-shadow-[0_0_12px_rgba(212,165,55,0.6)]" />
+            <BrandMark priority className="drop-shadow-[0_0_10px_rgba(207,225,227,0.35)]" />
             Aquarius&nbsp;Solutions
           </Link>
           <Link
@@ -154,7 +154,7 @@ export default function DeleteAccount() {
       <footer className="border-t border-white/10 px-6 py-8">
         <div className="mx-auto flex w-full max-w-3xl flex-col items-center justify-between gap-3 text-sm text-white/40 sm:flex-row">
           <span className="flex items-center gap-2">
-            <AquariusGlyph className="text-pearl" /> Aquarius Solutions, S.R.L.
+            <BrandMark size={20} /> Aquarius Solutions, S.R.L.
           </span>
           <div className="flex items-center gap-4">
             <Link href="/privacy" className="transition-colors hover:text-white">
