@@ -141,7 +141,7 @@ export default function VenusLoveDeleteAccount() {
       <footer className="border-t border-white/10 px-6 py-8">
         <div className="mx-auto flex w-full max-w-3xl flex-col items-center justify-between gap-3 text-sm text-white/40 sm:flex-row">
           <span className="flex items-center gap-2">
-            <BrandMark size={20} /> Aquarius Solutions, S.R.L.
+            <BrandMark size={20} className="opacity-60" /> Aquarius Solutions, S.R.L.
           </span>
           <span>© {new Date().getFullYear()} — Ideas that soar.</span>
         </div>
