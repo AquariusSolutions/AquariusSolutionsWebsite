@@ -68,6 +68,7 @@ const APPS: App[] = [
     icon: "/apps/venus-love.png",
     tag: "Web app · iPhone & Android",
     web: "https://venuslove.aquariussolutions.com.do",
+    play: "https://play.google.com/store/apps/details?id=com.aquariussolutions.venuslove",
     body: "Plan dates you'll both love, stay in sync with her cycle day by day, chat with your partner, and meet singles who fit you.",
   },
 ];
